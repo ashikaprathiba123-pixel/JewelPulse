@@ -1,0 +1,15 @@
+{
+  "name": "jewelpulse-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "node backend/server.js",
+    "dev:customer": "npm run dev:customer --prefix frontend",
+    "dev:admin": "npm run dev:admin --prefix frontend",
+    "build:customer": "npm run build:customer --prefix frontend",
+    "build:admin": "npm run build:admin --prefix frontend"
+  },
+  "dependencies": {
+    "nodemailer": "^10.1.0"
+  }
+}
